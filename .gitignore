@@ -1,0 +1,38 @@
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Gradle
+.gradle/
+.kotlin/
+**/build/
+
+# Configuracion local
+local.properties
+
+# Android
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Archivos compilados
+*.apk
+*.aab
+
+# Seguridad y credenciales
+*.jks
+*.keystore
+keystore.properties
+.env
+.env.*
+!.env.example
+
+# Imagenes originales del proyecto
+/imagenes/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
